@@ -13,7 +13,7 @@ export default {
     { arquivo: "foto4.jpeg",  frase: "Com você, até o silêncio brilha." },
     { arquivo: "foto5.jpeg",  frase: "Você transforma dias comuns em lembranças." },
     { arquivo: "foto6.jpeg",  frase: "Meu lugar preferido é quando estamos juntos." },
-    { arquivo: "foto7.jpeg",  frase: "Cada riso nosso ainda ecoa por aquelas salas e corredores." },
+    { arquivo: "foto7.jpeg",  frase: "Cada sorriso nosso ainda ecoa por aquelas salas e corredores." },
     { arquivo: "foto8.jpeg",  frase: "Que sorte a sua fazer parte da minha vida." },
     { arquivo: "foto9.jpg",  frase: "A nossa amizade é o meu céu inteiro." },
     { arquivo: "foto10.jpeg", frase: "E o melhor ainda está por vir." }
